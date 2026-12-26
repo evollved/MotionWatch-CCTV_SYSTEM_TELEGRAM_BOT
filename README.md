@@ -1,6 +1,6 @@
-```markdown
 # MotionWatch — CCTV Surveillance System with Telegram Bot
 
+```markdown
 Автоматизированная система видеонаблюдения с детекцией движения и объектов (YOLOv8),
 поддержкой ONVIF, оптимизацией под железо и уведомлениями в Telegram.
 
